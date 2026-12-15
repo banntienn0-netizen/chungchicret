@@ -1,0 +1,722 @@
+---
+version: alpha
+name: Muacert
+description: |
+  Mua Cert presents a modern, gradient-driven aesthetic that blends vibrancy
+  with clarity. The design system employs a striking animated gradient
+  band—flowing from cyan blue through violet and pink to orange—that establishes
+  energy and movement at the hero level. The overall mood is accessible and
+  trustworthy, with a light, airy canvas (#F2F2F7) that keeps interfaces clean
+  and readable. Dark, legible text (#1D1D1F) sits against neutral backgrounds,
+  creating high contrast and approachability. The brand leans on Apple's system
+  typography family for consistency, reinforcing familiarity and professional
+  confidence in a certificate-distribution platform.
+source:
+  url: "https://muacert.com/"
+  pagesAnalyzed: 1
+  extractedAt: 2026-12-15
+  tokensMeasured: true
+colors:
+  primary: "#0071E3"
+  link: "#0000EE"
+  canvas: "#F2F2F7"
+  on-primary: "#FFFFFF"
+  ink: "#1D1D1F"
+  body: "#8E8E93"
+  hairline: "#3C3C3C"
+  accent-1: "#2ECC71"
+  accent-2: "#DE071C"
+  neutral-1: "#000000"
+typography:
+  display-lg:
+    fontFamily: -apple-system
+    fontSize: 48px
+    fontWeight: 700
+    lineHeight: 1.1
+    letterSpacing: -1.92px
+  display-md:
+    fontFamily: -apple-system
+    fontSize: 45px
+    fontWeight: 600
+    lineHeight: 1.6
+    letterSpacing: 0px
+  heading-xxl:
+    fontFamily: -apple-system
+    fontSize: 30px
+    fontWeight: 400
+    lineHeight: 1
+    letterSpacing: 0px
+  heading-xl:
+    fontFamily: -apple-system
+    fontSize: 22.5px
+    fontWeight: 600
+    lineHeight: 1.6
+    letterSpacing: 0px
+  heading-lg:
+    fontFamily: -apple-system
+    fontSize: 22px
+    fontWeight: 700
+    lineHeight: 1.35
+    letterSpacing: 0px
+  heading-md:
+    fontFamily: -apple-system
+    fontSize: 16.8px
+    fontWeight: 700
+    lineHeight: 1.35
+    letterSpacing: 0px
+  heading-sm:
+    fontFamily: -apple-system
+    fontSize: 16px
+    fontWeight: 600
+    lineHeight: 1.4
+    letterSpacing: 0px
+  heading-xs:
+    fontFamily: -apple-system
+    fontSize: 15px
+    fontWeight: 500
+    lineHeight: 1.6
+    letterSpacing: 0px
+  body-xl:
+    fontFamily: -apple-system
+    fontSize: 22.5px
+    fontWeight: 400
+    lineHeight: 1.6
+    letterSpacing: 0px
+  body-xl-strong:
+    fontFamily: -apple-system
+    fontSize: 22.5px
+    fontWeight: 500
+    lineHeight: 1.6
+    letterSpacing: 0px
+  body-lg:
+    fontFamily: -apple-system
+    fontSize: 15px
+    fontWeight: 400
+    lineHeight: 1.6
+    letterSpacing: 0px
+  body-lg-tight:
+    fontFamily: -apple-system
+    fontSize: 15px
+    fontWeight: 400
+    lineHeight: 1.5
+    letterSpacing: 0px
+  body-md:
+    fontFamily: -apple-system
+    fontSize: 14px
+    fontWeight: 400
+    lineHeight: 1.5
+    letterSpacing: 0px
+  body-sm:
+    fontFamily: -apple-system
+    fontSize: 13px
+    fontWeight: 400
+    lineHeight: 1.6
+    letterSpacing: 0px
+  button-sm:
+    fontFamily: Arial
+    fontSize: 15px
+    fontWeight: 400
+    letterSpacing: 0px
+  button-sm-strong:
+    fontFamily: Arial
+    fontSize: 15px
+    fontWeight: 600
+    letterSpacing: 0px
+  label:
+    fontFamily: -apple-system
+    fontSize: 14.25px
+    fontWeight: 400
+    lineHeight: 1.6
+    letterSpacing: 0px
+  caption-sm:
+    fontFamily: -apple-system
+    fontSize: 12px
+    fontWeight: 400
+    lineHeight: 1.6
+    letterSpacing: 0px
+  caption-xs:
+    fontFamily: -apple-system
+    fontSize: 11.7px
+    fontWeight: 600
+    lineHeight: 1.35
+    letterSpacing: 0px
+  code-sm:
+    fontFamily: ui-monospace
+    fontSize: 12.6px
+    fontWeight: 600
+    lineHeight: 1.55
+    letterSpacing: 0px
+  code-xs:
+    fontFamily: ui-monospace
+    fontSize: 11.7px
+    fontWeight: 400
+    lineHeight: 1.35
+    letterSpacing: 0px
+rounded:
+  none: 0px
+  xs: 6px
+  sm: 14px
+  full: 9999px
+spacing:
+  xxs: 4px
+  xs: 8px
+  sm: 12px
+  md: 16px
+  lg: 20px
+  xl: 24px
+  xxl: 28px
+  xxxl: 32px
+  section: 36px
+  band: 48px
+borderWidths:
+  thin: 1px
+  medium: 2px
+shadows:
+  sm: "rgba(0, 0, 0, 0.5) 0px 0px 20px 1px"
+  md: "rgba(0, 0, 0, 0.1) 0px 0px 10px 0px"
+elevationStrategy: progressive
+themes:
+  derived: dark   # the other theme is the site's measured palette
+  light:
+    bg: "#F2F2F7"
+    surface: "#EBEBF0"
+    surfaceRaised: "#E3E3E8"
+    text: "#1D1D1F"
+    textMuted: "#8E8E93"
+    border: "#3C3C3C"
+    accent: "#0071E3"
+    accentFg: "#FFFFFF"
+    focusRing: "#0071E3"
+    elevation: shadow
+  dark:
+    bg: "#090F16"
+    surface: "#181D24"
+    surfaceRaised: "#242930"
+    text: "#F5F9FE"
+    textMuted: "#9BA0A6"
+    border: "#30353B"
+    accent: "#007BF7"
+    accentFg: "#0B0B0C"
+    focusRing: "#0071E3"
+    elevation: "border+surface"
+  contrastFailures:
+    - "light: muted on bg = 2.92:1 (needs 4.5:1)"
+gradients:
+  - context: section
+    kind: linear
+    value: "linear-gradient(108deg, rgb(8, 148, 255), rgb(201, 89, 221) 34%, rgb(255, 46, 84) 68%, rgb(255, 144, 4))"
+  - context: section
+    kind: linear
+    value: "linear-gradient(90deg, rgb(59, 93, 245), rgb(135, 55, 255))"
+components:
+  button-primary:
+    typography: "{typography.button-sm-strong}"
+    textColor: "{colors.on-primary}"
+    height: 36px
+    padding: "8px 16px 8px 16px"
+    rounded: 20px
+    backgroundColor: "{colors.primary}"
+  button-primary-lg:
+    typography: "{typography.button-sm}"
+    textColor: "{colors.on-primary}"
+    height: 40px
+    padding: "10px 20px 10px 20px"
+    rounded: "{rounded.sm}"
+    backgroundColor: "{colors.primary}"
+  button-outline:
+    textColor: "{colors.ink}"
+    border: "1px solid rgba(60, 60, 60, 0.12)"
+    height: 44px
+    padding: "8px 13.6px 8px 13.6px"
+    fontSize: 15px
+    fontFamily: -apple-system
+    fontWeight: 600
+    lineHeight: 1.6
+    rounded: 10px
+  button-icon:
+    textColor: "{colors.neutral-1}"
+    height: 38px
+    padding: "8px 8px 8px 8px"
+    fontSize: 13.3333px
+    fontFamily: Arial
+    fontWeight: 400
+    rounded: "50%"
+  card:
+    typography: "{typography.body-lg}"
+    textColor: "{colors.ink}"
+    padding: "0px 24px 0px 24px"
+  navigation:
+    typography: "{typography.body-lg}"
+    textColor: "{colors.ink}"
+    border: "1px solid rgba(60, 60, 60, 0.12)"
+    height: 70px
+    padding: "15px 22.5px 15px 22.5px"
+    rounded: 50px
+    backgroundColor: "rgba(255, 255, 255, 0.027)"
+  footer:
+    typography: "{typography.body-lg}"
+    textColor: "{colors.ink}"
+    border: "1px solid rgba(60, 60, 60, 0.12)"
+    padding: "48px 48px 88px 48px"
+    rounded: "20px 20px 0px 0px"
+    backgroundColor: "{colors.on-primary}"
+  link:
+    textColor: "{colors.on-primary}"
+    padding: "8px 20px 8px 20px"
+    fontSize: 18.75px
+    fontFamily: -apple-system
+    fontWeight: 500
+    lineHeight: 1.6
+    rounded: 999px
+  link-2:
+    textColor: "{colors.neutral-1}"
+    padding: "8px 20px 8px 20px"
+    fontSize: 18.75px
+    fontFamily: -apple-system
+    fontWeight: 500
+    lineHeight: 1.6
+    rounded: 999px
+states:
+  other-hover:
+    target: other
+    state: hover
+    backgroundColor: "rgb(33, 98, 179)"
+  button-hover:
+    target: button
+    state: hover
+    backgroundColor: "rgba(0, 0, 0, 0.05)"
+  link-hover:
+    target: link
+    state: hover
+    textDecoration: underline
+  card-hover:
+    target: card
+    state: hover
+    boxShadow: "rgba(0, 123, 255, 0.4) 0px 0px 30px"
+  other-active:
+    target: other
+    state: active
+    backgroundColor: "rgba(66, 133, 244, 0.1)"
+  other-focus:
+    target: other
+    state: focus
+    outline: none
+    borderColor: currentcolor
+    borderWidth: medium
+breakpoints:
+  - width: 375
+    containerWidth: 351
+    gridColumns: 1
+    navLinksVisible: 12
+    menuToggleVisible: true
+    headingPx: 30
+    bodyPx: 15
+    sectionPaddingX: 20
+  - width: 768
+    containerWidth: 744
+    gridColumns: 1
+    navLinksVisible: 12
+    menuToggleVisible: true
+    headingPx: 30
+    bodyPx: 15
+    sectionPaddingX: 20
+  - width: 1024
+    containerWidth: 1000
+    gridColumns: 1
+    navLinksVisible: 12
+    menuToggleVisible: true
+    headingPx: 45
+    bodyPx: 15
+    sectionPaddingX: 20
+  - width: 1280
+    containerWidth: 1040
+    gridColumns: 1
+    navLinksVisible: 6
+    menuToggleVisible: false
+    headingPx: 45
+    bodyPx: 15
+    sectionPaddingX: 20
+  - width: 1440
+    containerWidth: 1280
+    gridColumns: 1
+    navLinksVisible: 6
+    menuToggleVisible: false
+    headingPx: 45
+    bodyPx: 15
+    sectionPaddingX: 20
+coverage:
+  statesFound: 19
+  gradientsFound: 2
+  rolesUnassigned: 3
+  archetypesUnnamed: 0
+  archetypesDetected: 0
+  responsiveMeasured: true
+  stylesheetsBlocked: true
+  semanticRampDeclared: false
+---
+
+# Design System Inspired by Mua Cert
+
+## 1. Visual Theme & Atmosphere
+
+Mua Cert presents a modern, gradient-driven aesthetic that blends vibrancy with clarity. The design system employs a striking animated gradient band—flowing from cyan blue through violet and pink to orange—that establishes energy and movement at the hero level. The overall mood is accessible and trustworthy, with a light, airy canvas (`{colors.canvas}` — `#F2F2F7`) that keeps interfaces clean and readable. Dark, legible text (`{colors.ink}` — `#1D1D1F`) sits against neutral backgrounds, creating high contrast and approachability. The brand leans on Apple's system typography family for consistency, reinforcing familiarity and professional confidence in a certificate-distribution platform.
+
+**Key Characteristics**
+
+- Vibrant, multi-stage gradient hero bands that signal dynamism and trustworthiness
+- Minimal use of shadows; depth achieved primarily through color blocking and gradients
+- Pill-shaped interactive buttons (`{rounded.sm}` — `14px` to `{rounded.full}` — `9999px`) that feel contemporary and touchable
+- High contrast neutral ramp (light canvas, dark ink) for accessibility
+- Apple system typography stack reinforces ecosystem alignment
+- Measured spacing and generous whitespace create calm, professional breathing room
+
+## 2. Color Palette & Roles
+
+### Primary
+
+- **Primary / Brand** (`{colors.primary}` — `#0071E3`): Core CTA fill, active states, brand accent in hero and interactive elements. Displays as a bright, saturated blue used in "Login" buttons and primary call-to-action elements.
+
+### Accent Colors
+
+- **Accent (Decorative)** (`{colors.accent-1}` — `#2ECC71`): Green accent with no assigned semantic role; treated as decorative or auxiliary highlight.
+- **Accent (Decorative)** (`{colors.accent-2}` — `#DE071C`): Red accent with no assigned semantic role; treated as decorative or auxiliary highlight.
+
+### Interactive
+
+- **Link** (`{colors.link}` — `#0000EE`): Standard inline link color, distinguishable from primary brand blue to signal distinct navigation destinations.
+
+### Neutral Scale
+
+- **Canvas** (`{colors.canvas}` — `#F2F2F7`): Default page background, light and neutral, establishes the foundational surface.
+- **Ink** (`{colors.ink}` — `#1D1D1F`): Primary text and heading color; near-black for maximum readability.
+- **Body** (`{colors.body}` — `#8E8E93`): Secondary text and body copy; a mid-tone gray for visual hierarchy.
+- **On Primary** (`{colors.on-primary}` — `#FFFFFF`): Label and text color when placed on brand-colored surfaces (e.g., button text).
+
+### Surface & Borders
+
+- **Hairline** (`{colors.hairline}` — `#3C3C3C`): 1px dividers, borders, and thin separators throughout the interface.
+- **Neutral (Black)** (`{colors.neutral-1}` — `#000000`): Pure black; used sparingly for maximum contrast or icon color.
+
+## 3. Typography Rules
+
+### Font Family
+
+**Primary:** `-apple-system` (San Francisco, Helvetica Neue, Arial; system font stack)  
+Fallback: `-webkit-system-font, BlinkMacSystemFont, sans-serif`
+
+**Secondary:** `Arial`  
+Fallback: `sans-serif`
+
+**Monospace:** `ui-monospace`  
+Fallback: `Courier New, monospace`
+
+### Hierarchy
+
+| Role | Font | Size | Weight | Line Height | Letter Spacing | Notes |
+|---|---|---|---|---|---|---|
+| **Display Large** | -apple-system | 48px | 700 | 1.1 | −1.92px | Hero heading; negative tracking creates premium feel |
+| **Display Medium** | -apple-system | 45px | 600 | 1.6 | 0px | Large section heading |
+| **Heading XXL** | -apple-system | 30px | 400 | 1.0 | 0px | Extra-large heading, loose line height |
+| **Heading XL** | -apple-system | 22.5px | 600 | 1.6 | 0px | Major section title |
+| **Heading LG** | -apple-system | 22px | 700 | 1.35 | 0px | Prominent section heading |
+| **Heading MD** | -apple-system | 16.8px | 700 | 1.35 | 0px | Medium heading, strong weight |
+| **Heading SM** | -apple-system | 16px | 600 | 1.4 | 0px | Smaller heading with mid-weight |
+| **Heading XS** | -apple-system | 15px | 500 | 1.6 | 0px | Minimal heading, medium weight |
+| **Body XL** | -apple-system | 22.5px | 400 | 1.6 | 0px | Large body text |
+| **Body XL Strong** | -apple-system | 22.5px | 500 | 1.6 | 0px | Large body, emphasised |
+| **Body LG** | -apple-system | 15px | 400 | 1.6 | 0px | Standard body text, relaxed line height |
+| **Body LG Tight** | -apple-system | 15px | 400 | 1.5 | 0px | Body text with tighter line height |
+| **Body MD** | -apple-system | 14px | 400 | 1.5 | 0px | Medium body, compact |
+| **Body SM** | -apple-system | 13px | 400 | 1.6 | 0px | Small body text |
+| **Label** | -apple-system | 14.25px | 400 | 1.6 | 0px | Form labels and input text |
+| **Button SM** | Arial | 15px | 400 | (measured) | 0px | Small button label |
+| **Button SM Strong** | Arial | 15px | 600 | (measured) | 0px | Small button label, bold |
+| **Caption SM** | -apple-system | 12px | 400 | 1.6 | 0px | Small caption |
+| **Caption XS** | -apple-system | 11.7px | 600 | 1.35 | 0px | Tiny caption, emphasised |
+| **Code SM** | ui-monospace | 12.6px | 600 | 1.55 | 0px | Small code block |
+| **Code XS** | ui-monospace | 11.7px | 400 | 1.35 | 0px | Tiny code text |
+
+### Principles
+
+- **Display sizes employ negative letter-spacing** (`−1.92px` on the largest display) to create optical tightness and premium visual impact.
+- **Hierarchy is enforced through size and weight**, not color; all text uses either ink or body gray to maintain simplicity.
+- **Line height is generous** (1.5–1.6 for body) to ensure scannability and reduce cognitive load in longer passages.
+- **Apple system fonts** unify the aesthetic with the iOS/macOS ecosystem, reinforcing trust in a certificate platform.
+- **Monospace fonts** are reserved for code and technical references only.
+
+## 4. Component Stylings
+
+### Buttons
+
+**Primary Button (Standard)**
+- **Font:** Arial, 15px, weight 600
+- **Color:** `{colors.on-primary}` (`#FFFFFF`)
+- **Background:** `{colors.primary}` (`#0071E3`)
+- **Padding:** `{spacing.xs}` 16px (`8px 16px`)
+- **Height:** 36px
+- **Border Radius:** `{rounded.sm}` (14px)
+- **Border:** None
+- **Shadow:** None
+- **Hover State:** `background-color: rgb(33, 98, 179)` (darker blue)
+
+**Primary Button (Large)**
+- **Font:** Arial, 15px, weight 400
+- **Color:** `{colors.on-primary}` (`#FFFFFF`)
+- **Background:** `{colors.primary}` (`#0071E3`)
+- **Padding:** 10px 20px
+- **Height:** 40px
+- **Border Radius:** `{rounded.sm}` (14px)
+- **Border:** None
+- **Shadow:** None
+
+**Outline Button**
+- **Font:** -apple-system, 15px, weight 600
+- **Color:** `{colors.ink}` (`#1D1D1F`)
+- **Background:** Transparent (`rgba(0, 0, 0, 0)`)
+- **Padding:** 8px 13.6px
+- **Height:** 44px
+- **Border Radius:** `{rounded.xs}` (10px)
+- **Border:** 1px solid `{colors.hairline}` (`rgba(60, 60, 60, 0.12)`)
+- **Shadow:** None
+- **Hover State:** `background-color: rgba(0, 0, 0, 0.07)`
+
+**Icon Button**
+- **Font:** Arial, 13.3333px, weight 400
+- **Color:** `{colors.neutral-1}` (`#000000`)
+- **Background:** Transparent (`rgba(0, 0, 0, 0)`)
+- **Padding:** `{spacing.xs}` (8px)
+- **Height:** 38px
+- **Width:** 38px
+- **Border Radius:** 50% (circular)
+- **Border:** None
+- **Shadow:** None
+
+### Cards & Containers
+
+**Default Card**
+- **Font:** -apple-system, 15px, weight 400
+- **Color:** `{colors.ink}` (`#1D1D1F`)
+- **Background:** Transparent (`rgba(0, 0, 0, 0)`)
+- **Padding:** 0px `{spacing.xl}` (24px)
+- **Border Radius:** `{rounded.none}` (0px)
+- **Border:** None
+- **Shadow:** None
+- **Hover State:** `box-shadow: rgba(0, 123, 255, 0.4) 0px 0px 30px` OR `rgba(255, 126, 95, 0.4) 0px 0px 30px` (colored glow, variant dependent)
+
+### Navigation
+
+**Default Navigation**
+- **Font:** -apple-system, 15px, weight 400
+- **Color:** `{colors.ink}` (`#1D1D1F`)
+- **Background:** Semi-transparent white (`rgba(255, 255, 255, 0.027)`)
+- **Padding:** `{spacing.md}` 22.5px (`15px 22.5px`)
+- **Height:** 70px
+- **Border Radius:** `{rounded.full}` (50px / pill-shaped)
+- **Border:** 1px solid `{colors.hairline}` (`rgba(60, 60, 60, 0.12)`)
+- **Shadow:** `rgba(0, 0, 0, 0.5) 0px 0px 20px 1px` (navigation depth)
+
+### Links
+
+**Link (Primary Style)**
+- **Font:** -apple-system, 18.75px, weight 500
+- **Color:** `{colors.on-primary}` (`#FFFFFF`)
+- **Background:** Transparent (`rgba(0, 0, 0, 0)`)
+- **Padding:** 8px `{spacing.lg}` (20px)
+- **Border Radius:** `{rounded.full}` (9999px)
+- **Border:** None
+- **Shadow:** None
+- **Hover State:** `text-decoration: underline`
+- **Focus State:** `outline: 2px solid var(--blue)`
+
+**Link (Secondary Style)**
+- **Font:** -apple-system, 18.75px, weight 500
+- **Color:** `{colors.neutral-1}` (`#000000`)
+- **Background:** Transparent (`rgba(0, 0, 0, 0)`)
+- **Padding:** 8px `{spacing.lg}` (20px)
+- **Border Radius:** `{rounded.full}` (9999px)
+- **Border:** None
+- **Shadow:** None
+
+### Footer
+
+**Default Footer**
+- **Font:** -apple-system, 15px, weight 400
+- **Color:** `{colors.ink}` (`#1D1D1F`)
+- **Background:** `{colors.on-primary}` (`#FFFFFF`)
+- **Padding:** `{spacing.band}` 48px `{spacing.band}` 88px
+- **Border Radius:** 20px 20px 0px 0px (rounded top corners only)
+- **Border:** 1px solid `{colors.hairline}` (`rgba(60, 60, 60, 0.12)`)
+- **Shadow:** None
+
+## 5. Layout Principles
+
+### Spacing System
+
+Base unit: `{spacing.xs}` (8px)
+
+**Complete Scale:**
+- `{spacing.xxs}` = 4px — micro spacing (icon padding, tight gaps)
+- `{spacing.xs}` = 8px — extra-small (button inner, tight elements)
+- `{spacing.sm}` = 12px — small (component inner padding)
+- `{spacing.md}` = 16px — medium (default padding, section dividers)
+- `{spacing.lg}` = 20px — large (button content, modest margins)
+- `{spacing.xl}` = 24px — extra-large (card padding, section padding)
+- `{spacing.xxl}` = 28px — extra-extra-large (generous component spacing)
+- `{spacing.xxxl}` = 32px — extra-extra-extra-large (layout breathing room)
+- `{spacing.section}` = 36px — section gap (inter-section spacing)
+- `{spacing.band}` = 48px — band padding (hero, footer large areas)
+
+**Usage Context:**
+- Buttons: `{spacing.xs}` horizontal, `{spacing.xs}` vertical
+- Cards: `{spacing.xl}` padding
+- Section horizontal: `{spacing.band}` (48px)
+- Inter-section vertical: `{spacing.band}` to `{spacing.section}`
+
+### Grid & Container
+
+- **Max Content Width:** 1280px (at 1440px viewport)
+- **Column Strategy:** Single-column layout maintained across all breakpoints (1 column measured at 375px, 768px, 1024px, 1280px, 1440px)
+- **Horizontal Padding:** `{spacing.lg}` (20px) on small viewports, scales modestly with available space
+- **Section Structure:** Hero band (gradient, full-width), content sections (centered, max 1280px), footer (full-width, rounded top)
+
+### Whitespace Philosophy
+
+The design system prioritizes generous whitespace to reduce cognitive load and establish a premium, breathing aesthetic. Sections are separated by substantial vertical gaps (`{spacing.band}` — 48px minimum). Content cards maintain inner padding of `{spacing.xl}` (24px). The light canvas (`{colors.canvas}` — `#F2F2F7`) provides soft background contrast without harshness, and the moderate line heights (1.5–1.6) on body text ensure text doesn't feel cramped. This philosophy reflects trust and professionalism in a certificate platform.
+
+### Border Radius Scale
+
+- **Sharp** (`{rounded.none}`) — 0px: Cards, images, some containers (no rounding)
+- **Small** (`{rounded.xs}`) — 6px: Outline buttons, tight input corners
+- **Medium** (`{rounded.sm}`) — 14px: Primary buttons, input fields (the most common interactive radius)
+- **Full / Pill** (`{rounded.full}`) — 9999px: Navigation bar, link buttons, circular elements
+
+### Border Widths
+
+- **Thin** (`1px`) — Default for dividers, input borders, card outlines (e.g., navigation border, footer border)
+- **Medium** (`2px`) — Strong emphasis borders, button outlines (not heavily used in extracted data; retained for completeness)
+
+## 6. Depth & Elevation
+
+| Level | Treatment | Use |
+|---|---|---|
+| **Flat** | No shadow; color blocking only | Default cards, backgrounds, non-interactive containers |
+| **Navigation** | `rgba(0, 0, 0, 0.5) 0px 0px 20px 1px` | Navigation bar drop shadow; establishes sticky/persistent depth |
+| **Custom** | `rgba(0, 0, 0, 0.1) 0px 0px 10px 0px` | Subtle card hover, overlay, or accent depth |
+
+**Shadow Philosophy:**  
+The system employs a **color-blocking** elevation strategy, with shadow used sparingly. Most depth comes from background color shifts (canvas to white to translucent overlays) rather than multiple layers. The two shadows measured are distinct: a prominent navigation shadow (20px blur, 0.5 opacity) signals persistence and anchoring, while a softer custom shadow (10px blur, 0.1 opacity) provides subtle hover feedback on cards.
+
+### Opacity Levels
+
+- **80%** (`0.80`) — Muted or secondary surfaces; slight transparency for layering
+- **70%** (`0.70`) — Further reduced visibility; background text or disabled states
+
+### Z-index / Layering
+
+- **Base / Default Layers:** z-index 1–4 (standard content, cards, sections)
+- **Dropdown / Overlay:** z-index 10–11 (menus, modals, popovers above base content)
+
+Layering is minimal and hierarchical: base content sits at 1–4, dropdowns and persistent overlays at 10–11, ensuring predictable stacking without excessive z-index management.
+
+## 7. Do's and Don'ts
+
+### Do
+
+- **Use the brand blue** (`{colors.primary}` — `#0071E3`) for all primary CTAs and interactive focus states; it is the definitive call-to-action color.
+- **Maintain high contrast** between `{colors.ink}` and `{colors.canvas}` for readability; never reduce this pair's contrast ratio.
+- **Employ generous spacing** (`{spacing.band}` — 48px between sections) to create calm, professional breathing room.
+- **Stick to pill-shaped buttons and navigation** (`{rounded.full}` — 9999px) for primary interactive elements; this is a defining trait of the system.
+- **Layer gradients from cyan to magenta to orange** (`linear-gradient(108deg, rgb(8, 148, 255), rgb(201, 89, 221) 34%, rgb(255, 46, 84) 68%, rgb(255, 144, 4))`) for hero sections to signal energy and vibrancy.
+- **Use -apple-system font family** as the primary typography; it ensures ecosystem alignment and familiarity.
+- **Apply color blocking for depth**, not excessive shadows; limit shadows to navigation and hover states.
+- **Stack elements in a single-column layout** on all breakpoints; never introduce multi-column grids.
+
+### Don't
+
+- **Don't use pure black** (`{colors.neutral-1}` — `#000000`) for body text; use `{colors.ink}` (`#1D1D1F`) for warmth and legibility.
+- **Don't reduce spacing below** `{spacing.md}` (16px) for section margins; cramping reduces professionalism.
+- **Don't apply multiple shadows** to a single element; the system limits itself to flat or one shadow layer.
+- **Don't invent semantic status colors** (error red, success green, warning yellow); the platform does not declare these roles.
+- **Don't round card corners** beyond `{rounded.none}` (0px); cards are intentionally sharp to contrast with rounded buttons.
+- **Don't use Arial** for body copy or headings; reserve Arial for buttons only.
+- **Don't add underlines to links** except on hover; the default link is signalled by color (`{colors.link}` — `#0000EE`) alone.
+- **Don't exceed a max-width of 1280px** for content; this maintains readability and visual hierarchy across desktop.
+
+## 8. Responsive Behavior
+
+### Breakpoints
+
+| Breakpoint | Viewport Width | Content Column | Nav Visible Links | Menu Toggle | Display Heading | Body Font | Section Padding X |
+|---|---|---|---|---|---|---|---|
+| **Mobile** | 375px | 351px | 12 | Yes | 30px | 15px | 20px |
+| **Tablet** | 768px | 744px | 12 | Yes | 30px | 15px | 20px |
+| **Laptop** | 1024px | 1000px | 12 | Yes | 45px | 15px | 20px |
+| **Desktop** | 1280px | 1040px | 6 | No | 45px | 15px | 20px |
+| **Large Desktop** | 1440px | 1280px | 6 | No | 45px | 15px | 20px |
+
+**Key Transitions:**
+- **Mobile to Tablet (375px → 768px):** No change in heading size or text; nav structure remains constant.
+- **Tablet to Laptop (768px → 1024px):** No change in heading size or text; nav structure remains constant.
+- **Laptop to Desktop (1024px → 1280px):** Display heading enlarges from 30px to 45px; nav visible links reduce from 12 to 6; menu toggle disappears; content column max-width increases to 1280px.
+- **Desktop to Large Desktop (1280px → 1440px):** Further content column expansion to 1280px; heading and text sizes remain stable.
+
+### Touch Targets
+
+- **Minimum Interactive Height:** 44px (measured on outline button, navigation bar)
+- **Minimum Interactive Width:** 36px (measured on primary button)
+- **Recommended Padding Around Touch:** `{spacing.xs}` to `{spacing.md}` (8–16px) on all sides to prevent accidental misses
+- **Icon Buttons:** 38px minimum (circular, `{rounded.full}`)
+
+### Collapsing Strategy
+
+- **Single-column layout persists across all breakpoints** (375px through 1440px); no multi-column grids are employed.
+- **Font sizes scale minimally:** display heading jumps from 30px (mobile/tablet/laptop) to 45px (desktop+), but body remains 15px throughout.
+- **Navigation link visibility:** At ≥1280px, all nav links are visible (12 at mobile, 6 at desktop indicates selective disclosure of secondary links).
+- **Section padding remains constant** at 20px horizontal across all sizes, suggesting a consistent horizontal margin strategy rather than aggressive rescaling.
+- **Content column max-width increases gradually** (351px mobile → 1280px large desktop) to accommodate larger screens without overwhelming line lengths.
+
+## 9. Agent Prompt Guide
+
+### Quick Color Reference
+
+- **Primary CTA:** Brand Blue (`{colors.primary}` — `#0071E3`)
+- **Text (Primary):** Ink (`{colors.ink}` — `#1D1D1F`)
+- **Text (Secondary):** Body Gray (`{colors.body}` — `#8E8E93`)
+- **Background (Page):** Canvas (`{colors.canvas}` — `#F2F2F7`)
+- **Background (Surfaces):** On Primary White (`{colors.on-primary}` — `#FFFFFF`)
+- **Link Color:** Link Blue (`{colors.link}` — `#0000EE`)
+- **Border / Divider:** Hairline (`{colors.hairline}` — `#3C3C3C`)
+- **Accents (Decorative):** Green (`#2ECC71`) and Red (`#DE071C`)
+
+### Iteration Guide
+
+1. **All primary CTAs must use** `{colors.primary}` (`#0071E3`) with white text (`{colors.on-primary}`) and pill-shaped border radius (`{rounded.full}`). Hover state darkens to `rgb(33, 98, 179)`.
+
+2. **Typography hierarchy is enforced by size and weight**, not color. Headings use `{colors.ink}` and `-apple-system` font; body uses `{colors.body}` gray and body-sized tokens (`{typography.body-lg}`, `{typography.body-md}`, etc.).
+
+3. **Spacing is prescribed:** sections are separated by `{spacing.band}` (48px); button padding is `{spacing.xs}` horizontal and `{spacing.xs}` vertical; card padding is `{spacing.xl}` (24px).
+
+4. **Buttons and navigation use pill shapes** (`{rounded.full}` or `{rounded.sm}`). Cards and images are sharp (`{rounded.none}`). Input fields use `{rounded.sm}` (14px).
+
+5. **Depth comes from color blocking and two measured shadows:** navigation carries a prominent shadow (`rgba(0, 0, 0, 0.5) 0px 0px 20px 1px`), and hover cards carry a softer glow (`rgba(0, 0, 0, 0.1) 0px 0px 10px 0px`). Most elements are flat.
+
+6. **Layouts are single-column** across all breakpoints. At desktop (≥1280px), content max-width is 1280px; on mobile (375px), it is ~351px. No multi-column grids are introduced.
+
+7. **Responsive text scales sparingly:** display headings jump from 30px (mobile–laptop) to 45px (desktop+); body text remains 15px consistently.
+
+8. **Interactivity states** include button hover (darker blue), link underline on hover, and card glow on hover. No additional disabled, focus-visible, or active states are painted unless explicitly measured in component extraction.
+
+## 10. Known Gaps
+
+- **Semantic Status Colors:** The site declares no error, success, warning, or info colors. Do not invent a status palette; none exists in the design system.
+- **Interaction States:** Only measured states are documented (button hover, link underline, card glow). Focus-visible, active, disabled, and loading states are not extracted and should not be assumed.
+- **Dark Mode / Themes:** The extraction captured one theme only. No dark mode variant was measured; the system is light-mode-only as evidenced.
+- **Component Variants:** Extracted components (button, card, navigation, footer, link) are limited to those measured in the page captures. Additional variants (badges, modals, tabs, toast notifications, dropdowns) are not documented and should not be assumed.
+- **Animation / Transition Timing:** No CSS transitions, keyframe animations, or timing functions were extracted. Hover and focus visual changes are static color shifts only.
+- **Typography Line Heights:** Line heights on `{typography.button-sm}` and `{typography.button-sm-strong}` were not measured and are marked as "not measured" in the hierarchy table.
+- **Extended Opacity / Transparency Scale:** Only two opacity levels (`0.80`, `0.70`) were observed; a fuller accessibility-focused transparency ramp is not documented.
+- **Multi-Column Grid Strategy:** The site uses a single-column layout exclusively. No breakpoint introduces a multi-column grid, and no component-level multi-column layout is present.
+- **Asset / Icon Library:** Icon styles, sizing, and color variants are not documented; only a single icon button variant was measured.
+- **Form Validation & Error States:** Input focus state is measured (`border-color: var(--uni-green)`, `box-shadow: 0 0 0 3px color-mix(...)`), but error, success, and warning input states are not visible in extracted data.
+- **Surfaces Behind Authentication:** The website was not accessed while authenticated; member-only or restricted surfaces are not covered.
+- **Print or High-Contrast Mode Variants:** No print or accessibility-specific (high-contrast) color modes were detected or measured.
